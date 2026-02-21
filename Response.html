@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Travel Blog</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .header {
+            width: 100%;
+            background-color: #1abc9c;
+            color: white;
+            text-align: center;
+            padding: 2%;
+        }
+
+        .navbar {
+            width: 100%;
+            background-color: #16a085;
+            text-align: center;
+            padding: 1%;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 0 2%;
+            font-weight: bold;
+        }
+
+        .container {
+            width: 100%;
+            display: flex;
+        }
+
+        .sidebar {
+            width: 30%;
+            background-color: #f1f1f1;
+            padding: 2%;
+            box-sizing: border-box;
+        }
+
+        .content {
+            width: 70%;
+            padding: 2%;
+            box-sizing: border-box;
+        }
+
+        .footer {
+            width: 100%;
+            background-color: #1abc9c;
+            color: white;
+            text-align: center;
+            padding: 2%;
+        }
+
+        /* Mobile View */
+        @media screen and (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .sidebar {
+                width: 100%;
+            }
+
+            .content {
+                width: 100%;
+            }
+
+            .navbar a {
+                display: block;
+                margin: 2% 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>Wanderlust Diaries</h1>
+        <p>Exploring the world, one city at a time</p>
+    </div>
+
+    <div class="navbar">
+        <a href="#">Destinations</a>
+        <a href="#">Travel Tips</a>
+        <a href="#">Food & Culture</a>
+        <a href="#">Gallery</a>
+    </div>
+
+    <div class="container">
+        <div class="sidebar">
+            <h2>Travel Notes</h2>
+            <p>Latest updates from my journeys across Asia and Europe.</p>
+            <p>Quick guides, packing tips, and budget hacks.</p>
+        </div>
+
+        <div class="content">
+            <h2>Featured Destination: Kyoto</h2>
+            <p>Kyoto is a city that blends tradition with modernity. From serene temples to bustling streets, it offers a unique cultural experience.</p>
+            <p>In this post, I’ll share my favorite spots, local food recommendations, and hidden gems you shouldn’t miss.</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>© 2026 Wanderlust Diaries | Designed for explorers</p>
+    </div>
+
+</body>
+</html>
